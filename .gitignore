@@ -1,0 +1,5 @@
+/target/
+/server/node_modules/
+**/.DS_Store
+*.log
+# server/dist/server.js 是随扩展分发的运行产物，需要提交，勿忽略
